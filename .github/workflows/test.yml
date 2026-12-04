@@ -1,0 +1,29 @@
+name: TDD Pipeline
+
+on: [push]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start
+        run: echo "Beginne mit Tests..."
+
+      # Code aus dem Repository laden
+      - uses: actions/checkout@v4
+
+      # Abhängigkeiten installieren
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      # TODO (Aufgabe 1): Füge hier den Schritt hinzu, der 'pytest' ausführt!
+      # Tipp: Schau dir an, wie oben 'echo' oder 'pip install' ausgeführt wird.
+      - name: Tests ausführen
+        run: echo "Noch keine Tests konfiguriert!"
+
+      - name: Notify success
+        if: success()
+        run: echo "Tests waren erfolgreich! (GREEN)"
+
+      - name: Notify failure
+        if: failure()
+        run: echo "Tests waren nicht erfolgreich! (RED)"
