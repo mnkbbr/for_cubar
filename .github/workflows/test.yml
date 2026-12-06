@@ -18,7 +18,7 @@ jobs:
       # TODO (Aufgabe 1): Füge hier den Schritt hinzu, der 'pytest' ausführt!
       # Tipp: Schau dir an, wie oben 'echo' oder 'pip install' ausgeführt wird.
       - name: Tests ausführen
-        run: echo "Noch keine Tests konfiguriert!"
+        run: pytest 
 
       - name: Notify success
         if: success()
