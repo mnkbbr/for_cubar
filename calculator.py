@@ -3,10 +3,8 @@
 # Achte noch nicht auf schönen Code oder Type-Hints – Hauptsache, die Tests werden grün!
 
 def addieren(a, b):
-    # TODO: Ersetze 'pass' durch die richtige Berechnung
-    pass
+    return a+b
 
 
 def subtrahieren(a, b):
-    # TODO: Ersetze 'pass' durch die richtige Berechnung
-    pass
+    return a-b
